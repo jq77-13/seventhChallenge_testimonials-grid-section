@@ -47,6 +47,13 @@ body {
   padding: 30px;
 }
 
+.quote-icon {
+  position: absolute;
+  z-index: 0;
+  padding-left: 400px;
+  margin-top: -20px;
+}
+
 .item1 .name,
 .item2 .name,
 .item4 .name {
@@ -174,6 +181,10 @@ body {
     grid-column-end: 1;
   }
 
+  .item1 img {
+    display: none;
+  }
+  
   .item1 {
     grid-row-start: 1;
     grid-row-end: 2;
